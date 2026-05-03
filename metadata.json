@@ -1,0 +1,6 @@
+{
+  "name": "Crop Emergency Assistant",
+  "description": "Real-time agricultural emergency advisor offering immediate rescue steps for farmers via image and text analysis.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
